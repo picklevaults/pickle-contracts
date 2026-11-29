@@ -41,7 +41,7 @@ npm run compile
 
 ## Status
 
-Not yet reviewed — unaudited. Use at your own risk.
+Not yet reviewed — unaudited. Use at your own risk. An internal self-review by the builder is in `SELF_AUDIT.md`; it is not an independent audit.
 
 ## License
 
