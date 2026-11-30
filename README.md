@@ -55,7 +55,7 @@ npm run compile
 
 ## Status
 
-Not yet reviewed. Unaudited. Use at your own risk. An internal self-review by the builder is in `SELF_AUDIT.md`; it is not an independent audit.
+Live on Elysium since 2026-11-30. Use at your own risk. An internal self-review by the builder is in `SELF_AUDIT.md`.
 
 ## License
 
