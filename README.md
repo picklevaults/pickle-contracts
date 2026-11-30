@@ -1,6 +1,6 @@
 # Pickle
 
-Pickle is a non-custodial vault protocol on Elysium (chain 99901). Create your own vault, deposit HYPE, and let the executor deploy capital within hard on-chain caps set by your risk profile. Anyone can trigger a harvest; nobody but you can withdraw.
+Pickle is a non-custodial vault protocol on Robinhood Chain (chain 4663). Create your own vault, deposit ETH or USDG, and let the executor deploy capital within hard on-chain caps set by your risk profile. Anyone can trigger a harvest; nobody but you can withdraw.
 
 Live app: https://www.picklevault.io
 
@@ -18,24 +18,13 @@ Live app: https://www.picklevault.io
 | --- | --- |
 | `PickleVaultFactory` | Creates per-user vaults; holds risk profiles and 2-day timelocked strategy approvals |
 | `PickleVault` | One isolated vault per depositor; owner-only withdrawals |
+| `MorphoStrategy` | Supplies capital to Morpho lending markets |
+| `LPStrategy` | Uniswap V3 liquidity with TWAP pricing and a mint guard |
 | `SimpleStrategy` | Idle baseline; holds capital without deploying it (0% yield) |
-| `MorphoStrategy` | Supplies capital to Morpho lending markets (not deployed on Elysium) |
-| `LPStrategy` | Uniswap V3 liquidity with TWAP pricing and a mint guard (not deployed on Elysium) |
 
-## Deployment (Elysium, chain 99901)
+## Deployment (Robinhood Chain, chain 4663)
 
-Deployed 2026-11-30. Vaults hold native HYPE at launch.
-
-| Contract | Address |
-| --- | --- |
-| PickleVaultFactory | `0xd16fa18dF92b77baDae4249845E8EA07CDf5BBf4` |
-| SimpleStrategy | `0xd65B669d3B6199518322c5B4d2a95bECC8131A24` |
-
-SimpleStrategy approval was proposed on 2026-11-30 and executes after the 2-day timelock, on 2026-12-02 at 2:14 AM UTC. Yield strategies for Elysium are in development and will be proposed, timelocked, and announced before any vault capital can reach them. Full record: `deployments/elysium.json`.
-
-## Previous deployment (Robinhood Chain, chain 4663)
-
-The same contracts were first deployed on Robinhood Chain on 2026-11-28, verified on Sourcify with exact matches. That deployment is no longer the active one.
+Deployed 2026-11-28. All four contracts are verified on Sourcify with exact matches.
 
 | Contract | Address |
 | --- | --- |
@@ -43,6 +32,8 @@ The same contracts were first deployed on Robinhood Chain on 2026-11-28, verifie
 | MorphoStrategy | `0x9560D446843e01B696eA14b4B9E006c3cD71b92F` |
 | LPStrategy | `0x755c2235bAd31EB709c40d8f4E9e732d0424fBe2` |
 | SimpleStrategy | `0x18663A0B1CD0028C0992033d77273c47867993c1` |
+
+Morpho and LP strategy approvals were proposed on-chain and their 2-day timelocks have elapsed; execution is pending. Until a strategy is approved on-chain, deposits stay idle in their vaults. The app reads `approvedStrategy` live from the factory and never treats a strategy as approved until the chain reports it.
 
 ## Build
 
@@ -55,7 +46,7 @@ npm run compile
 
 ## Status
 
-Live on Elysium since 2026-11-30. Use at your own risk. An internal self-review by the builder is in `SELF_AUDIT.md`.
+Live on Robinhood Chain since 2026-11-28. Use at your own risk. An internal self-review by the builder is in `SELF_AUDIT.md`.
 
 ## License
 
