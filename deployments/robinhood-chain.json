@@ -1,41 +1,57 @@
 {
-  "network": "Robinhood Chain",
-  "chainId": 4663,
   "admin": "0x9229618e78277d3C883CDECC58BdD720d7ED2377",
-  "executor": "0xdD47Bb650E75D4651a6207BD87D873D6cCf5b0Db",
+  "chainId": 4663,
+  "compiler": {
+    "evmVersion": "shanghai",
+    "optimizer": {
+      "enabled": true,
+      "runs": 1
+    },
+    "version": "0.8.39+commit.ce47f2c8",
+    "viaIR": true
+  },
   "contracts": {
+    "LPStrategy": {
+      "address": "0x755c2235bAd31EB709c40d8f4E9e732d0424fBe2",
+      "approvalEtaUtc": "2026-11-30T06:10:45Z",
+      "approvalExecutedTx": "0xd65590e2768597db3450cb702b9c47c51a25077c5d7e274f8a4da7ff41554a88",
+      "approvalProposedTx": "0xf83657bddc7f7c18ffa534f78cc3bcd101f10a207d4303cdee53c86e0a3329d5",
+      "approved": true,
+      "deployTx": "0x9cd2a9336ddfd24f1aa7904526b284c2f2094d8a9e560cf18c8cba20246930b8",
+      "sourcify": "exact_match (60191127)"
+    },
+    "MorphoStrategy": {
+      "address": "0x9560D446843e01B696eA14b4B9E006c3cD71b92F",
+      "approvalEtaUtc": "2026-11-30T06:10:22Z",
+      "approvalExecutedTx": "0x4e33802f32e6892f13a6f65aecc2ce4e7cd6600d82e117f56c3571b061128eaa",
+      "approvalProposedTx": "0x81eb2ff821afb23f7fe9450d03cb048ab24936cf0e144fa56f16af53f8fa6ae5",
+      "approved": true,
+      "deployTx": "0xb660d5de575c1314240107ac8169865092faf80731eb9ce50deb9577871ac544",
+      "sourcify": "exact_match (60191107)"
+    },
     "PickleVaultFactory": {
       "address": "0x9afE9029b8aE5e012f8499c6b07344EB47F2f115",
       "deployTx": "0x20bfcc9e6a2c9a9fa52574c779d87b4fdfd2790193a4cccfd67592de582a13a8",
       "sourcify": "exact_match (60191105)"
     },
-    "MorphoStrategy": {
-      "address": "0x9560D446843e01B696eA14b4B9E006c3cD71b92F",
-      "deployTx": "0xb660d5de575c1314240107ac8169865092faf80731eb9ce50deb9577871ac544",
-      "sourcify": "exact_match (60191107)",
-      "approvalProposedTx": "0x81eb2ff821afb23f7fe9450d03cb048ab24936cf0e144fa56f16af53f8fa6ae5",
-      "approvalEtaUtc": "2026-11-30T06:10:22Z"
-    },
-    "LPStrategy": {
-      "address": "0x755c2235bAd31EB709c40d8f4E9e732d0424fBe2",
-      "deployTx": "0x9cd2a9336ddfd24f1aa7904526b284c2f2094d8a9e560cf18c8cba20246930b8",
-      "sourcify": "exact_match (60191127)",
-      "approvalProposedTx": "0xf83657bddc7f7c18ffa534f78cc3bcd101f10a207d4303cdee53c86e0a3329d5",
-      "approvalEtaUtc": "2026-11-30T06:10:45Z"
-    },
     "SimpleStrategy": {
       "address": "0x18663A0B1CD0028C0992033d77273c47867993c1",
+      "approved": false,
       "deployTx": "0x78307a7369138786845c65fbfa5d68f122644ca603da9a05fd815a70b9f1e57e",
       "sourcify": "exact_match (60191136)"
     }
   },
-  "compiler": {
-    "version": "0.8.39+commit.ce47f2c8",
-    "optimizer": {
-      "enabled": true,
-      "runs": 1
-    },
-    "viaIR": true,
-    "evmVersion": "shanghai"
+  "executor": "0xdD47Bb650E75D4651a6207BD87D873D6cCf5b0Db",
+  "network": "Robinhood Chain",
+  "token": {
+    "address": "0x54ef51e5750372ee59d68864b749bf539f23022c",
+    "creatorTaxBps": 200,
+    "curve": "0xa5dc84797e295a7091e8009367f18495a6e10245",
+    "graduationThresholdEth": "4.2",
+    "launchedUtc": "2026-12-03",
+    "launchpad": "Pons (bonding curve, Robinhood Chain)",
+    "name": "Pickle Vault",
+    "supply": "1000000000",
+    "symbol": "PICKLE"
   }
 }

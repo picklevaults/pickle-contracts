@@ -33,7 +33,22 @@ Deployed 2026-11-28. All four contracts are verified on Sourcify with exact matc
 | LPStrategy | `0x755c2235bAd31EB709c40d8f4E9e732d0424fBe2` |
 | SimpleStrategy | `0x18663A0B1CD0028C0992033d77273c47867993c1` |
 
-Morpho and LP strategy approvals were proposed on-chain and their 2-day timelocks have elapsed; execution is pending. Until a strategy is approved on-chain, deposits stay idle in their vaults. The app reads `approvedStrategy` live from the factory and never treats a strategy as approved until the chain reports it.
+Morpho and LP strategy approvals were proposed on-chain, their 2-day timelocks elapsed, and both approvals were executed on 2026-12-01. The app reads `approvedStrategy` live from the factory and never treats a strategy as approved until the chain reports it.
+
+## Token
+
+Pickle Vault ($PICKLE) launched 2026-12-03 on Pons, on a bonding curve on Robinhood Chain.
+
+| Item | Value |
+| --- | --- |
+| Token | `0x54ef51e5750372ee59d68864b749bf539f23022c` |
+| Bonding curve | `0xa5dc84797e295a7091e8009367f18495a6e10245` |
+| Supply | 1,000,000,000 |
+| Creator tax | 2% |
+| Curve fee | 1% |
+| Graduation | At 4.2 ETH raised, liquidity moves to a Uniswap v4 pool and locks permanently |
+
+No presale, no insider allocation.
 
 ## Build
 
@@ -51,3 +66,4 @@ Live on Robinhood Chain since 2026-11-28. Use at your own risk. An internal self
 ## License
 
 MIT
+
